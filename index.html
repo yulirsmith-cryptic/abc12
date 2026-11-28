@@ -386,6 +386,15 @@ footer a { color: var(--gold); }
 .phla .snap { transform: rotate(2.5deg); box-shadow: 12px 12px 0 var(--violet); }
 .phla .snap img { aspect-ratio: 4/3; }
 @media (max-width: 900px) { .phla .wrap { grid-template-columns: 1fr; } .phla { padding: 50px 0 80px; } }
+
+.org-band { padding: 40px 0 0; }
+.org-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 22px 32px; background: var(--lav-bright); border: 3px solid var(--plum); border-radius: 28px; box-shadow: 10px 10px 0 var(--violet); padding: 32px 36px; position: relative; }
+.org-cta > div { flex: 1 1 420px; }
+.org-cta .kicker { margin-bottom: 6px; }
+.org-cta h2 { font-size: clamp(28px, 3.4vw, 42px); color: var(--plum); margin-bottom: 10px; }
+.org-cta p { margin: 0; color: var(--plum); max-width: 34em; }
+.org-cta .doodle { top: -22px; right: 28px; width: 44px; height: 44px; }
+@media (max-width: 520px) { .org-cta { padding: 26px 22px; } }
 </style>
 </head>
 <body>
@@ -449,6 +458,20 @@ footer a { color: var(--gold); }
   </div>
   <div class="ribbon r2"><div class="track"><span>Medi-Cal welcome</span><span>Black &amp; queer affirming</span><span>Lactation kits &amp; pumps</span><span>Care bags</span><span>Belly casting</span><span>Midwifery policy</span><span>Medi-Cal welcome</span><span>Black &amp; queer affirming</span><span>Lactation kits &amp; pumps</span><span>Care bags</span><span>Belly casting</span><span>Midwifery policy</span></div></div>
   </div>
+
+  <section class="org-band" id="phla-org">
+    <div class="wrap">
+      <div class="org-cta">
+        <svg class="doodle" fill="#f7b32b" aria-hidden="true"><use href="#spark"/></svg>
+        <div>
+          <p class="kicker">Perinatal Health Leadership Academy</p>
+          <h2>Want PHLA for your organization?</h2>
+          <p>We can adapt the Academy for your region, your workforce, and the policy priorities you&rsquo;re already working on. Tell us what you&rsquo;re trying to build.</p>
+        </div>
+        <a class="pill plum" href="https://docs.google.com/forms/d/e/1FAIpQLScDYZRhEyQxtvAeg9AIysv6BTTeTIVKegH2q77VUgoUMmCqlw/viewform" target="_blank" rel="noopener">Bring PHLA to your organization</a>
+      </div>
+    </div>
+  </section>
 
   <section class="around" id="around">
     <div class="wrap">
